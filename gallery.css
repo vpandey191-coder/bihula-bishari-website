@@ -1,0 +1,150 @@
+css
+/* gallery.css — video and image galleries for Bihula Bishari /
+/* FILTER BUTTONS /
+.gallery-filters {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin: 2rem 0;
+}
+.gallery-filters button {
+padding: 0.5rem 1.1rem;
+border: 1px solid var(--line);
+background: transparent;
+font-family: inherit;
+font-size: 0.9rem;
+cursor: pointer;
+color: var(--ink);
+transition: all 0.2s ease;
+}
+.gallery-filters button:hover { border-color: var(--accent); color: var(--accent); }
+.gallery-filters button.active {
+background: var(--ink);
+color: var(--bg);
+border-color: var(--ink);
+}
+/* VIDEO GRID /
+.video-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 2rem;
+margin: 2rem 0;
+}
+.video-card {
+border: 1px solid var(--line);
+background: #fff;
+overflow: hidden;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.video-card:hover {
+transform: translateY(-3px);
+box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+.video-card video {
+width: 100%;
+display: block;
+aspect-ratio: 16 / 9;
+background: #000;
+object-fit: cover;
+}
+.video-card figcaption { padding: 1rem 1.2rem; }
+.video-card h3 {
+font-size: 1.05rem;
+margin-bottom: 0.3rem;
+font-weight: normal;
+}
+.video-card p {
+font-size: 0.9rem;
+color: var(--muted);
+margin: 0;
+}
+/* IMAGE GRID — masonry-like /
+.image-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+gap: 1rem;
+margin: 2rem 0;
+}
+.image-card {
+position: relative;
+overflow: hidden;
+cursor: pointer;
+background: #f0e6d8;
+aspect-ratio: 4 / 5;
+}
+.image-card img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+transition: transform 0.4s ease, opacity 0.4s ease;
+}
+.image-card:hover img {
+transform: scale(1.04);
+opacity: 0.92;
+}
+.image-card figcaption {
+position: absolute;
+left: 0; right: 0; bottom: 0;
+padding: 0.8rem 1rem;
+background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+color: #fff;
+font-size: 0.85rem;
+opacity: 0;
+transition: opacity 0.3s ease;
+}
+.image-card:hover figcaption { opacity: 1; }
+/* Filtering — hidden class /
+.is-hidden { display: none !important; }
+/* LIGHTBOX /
+.lightbox {
+display: none;
+position: fixed;
+inset: 0;
+background: rgba(20, 16, 12, 0.96);
+z-index: 999;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+padding: 2rem;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+max-width: 90vw;
+max-height: 80vh;
+object-fit: contain;
+box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+.lightbox-caption {
+color: #fdf6ec;
+margin-top: 1rem;
+font-size: 0.95rem;
+text-align: center;
+}
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+position: absolute;
+background: transparent;
+border: none;
+color: #fdf6ec;
+font-size: 2.5rem;
+cursor: pointer;
+font-family: inherit;
+line-height: 1;
+padding: 0.5rem 1rem;
+transition: opacity 0.2s;
+}
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover { opacity: 0.7; }
+.lightbox-close { top: 1rem; right: 1.5rem; font-size: 2rem; }
+.lightbox-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+/* MOBILE /
+@media (max-width: 600px) {
+.video-grid { grid-template-columns: 1fr; }
+.image-grid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+.image-card figcaption { opacity: 1; font-size: 0.75rem; padding: 0.5rem; }
+.lightbox-prev, .lightbox-next { font-size: 2rem; }
+}
