@@ -1,0 +1,127 @@
+{
+"title": "Manasa — Serpent Goddess Idol",
+"image": "images/manasa-murti.jpg",
+"alt": "Manasa goddess idol",
+"caption": "Manasa — Serpent Goddess Idol",
+"category": "manasa"
+}
+```
+data/gallery-images/02-manasa-shrine.json
+```json
+{
+"title": "Manasa Shrine",
+"image": "images/manasa-shrine.jpg",
+"alt": "Manasa shrine with flowers",
+"caption": "Manasa Shrine — Flower Offering",
+"category": "manasa"
+}
+```
+data/gallery-images/03-manasa-snake.json
+```json
+{
+"title": "Serpent Symbol",
+"image": "images/manasa-snake.jpg",
+"alt": "Decorated serpent symbol",
+"caption": "Serpent Symbol — Manasa's Emblem",
+"category": "manasa"
+}
+```
+data/gallery-images/04-bihula-murti.json
+```json
+{
+"title": "Bihula Idol",
+"image": "images/bihula-murti.jpg",
+"alt": "Bihula idol at festival",
+"caption": "Bihula — The Devoted Wife",
+"category": "bihula"
+}
+```
+data/gallery-images/05-lakhindar-murti.json
+```json
+{
+"title": "Lakhindar Idol",
+"image": "images/lakhindar-murti.jpg",
+"alt": "Lakhindar idol",
+"caption": "Lakhindar — Bihula's Husband",
+"category": "bihula"
+}
+```
+data/gallery-images/06-bihula-lakhindar-pair.json
+```json
+{
+"title": "Bihula & Lakhindar",
+"image": "images/bihula-lakhindar-pair.jpg",
+"alt": "Bihula and Lakhindar together",
+"caption": "Bihula & Lakhindar",
+"category": "bihula"
+}
+```
+data/gallery-images/07-puja-thali.json
+```json
+{
+"title": "Puja Thali",
+"image": "images/puja-thali.jpg",
+"alt": "Puja offering plate",
+"caption": "Puja Thali — Ritual Offerings",
+"category": "ritual"
+}
+```
+data/gallery-images/08-diya-lamps.json
+```json
+{
+"title": "Diya Lamps",
+"image": "images/diya-lamps.jpg",
+"alt": "Oil lamps during evening aarti",
+"caption": "Diya Lamps — Evening Aarti",
+"category": "ritual"
+}
+```
+data/gallery-images/09-bhasan-stage.json
+```json
+{
+"title": "Bhasan Stage",
+"image": "images/bhasan-stage.jpg",
+"alt": "Bhasan folk performance stage",
+"caption": "Bhasan Stage — Folk Performance",
+"category": "ritual"
+}
+```
+data/gallery-images/10-decorated-boat.json
+```json
+{
+"title": "Decorated Bera",
+"image": "images/decorated-boat.jpg",
+"alt": "Decorated ritual boat",
+"caption": "Decorated Bera — Ritual Boat",
+"category": "boat"
+}
+```
+data/gallery-images/11-river-ghat.json
+```json
+{
+"title": "River Ghat",
+"image": "images/river-ghat.jpg",
+"alt": "River ghat at dawn",
+"caption": "River Ghat — Bera Bhasa",
+"category": "boat"
+}
+```
+data/gallery-images/12-festival-crowd.json
+```json
+{
+"title": "Festival Gathering",
+"image": "images/festival-crowd.jpg",
+"alt": "Festival gathering",
+"caption": "Festival Gathering",
+"category": "festival"
+}
+```
+data/gallery-images/13-procession.json
+```json
+{
+"title": "Procession",
+"image": "images/procession.jpg",
+"alt": "Procession with idols",
+"caption": "Procession — Idols on the Move",
+"category": "festival"
+}
