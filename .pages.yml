@@ -1,0 +1,69 @@
+Pages CMS config for Bihula Bishari
+# Editor UI: https://app.pagescms.org
+
+media:
+  input: images
+  output: images
+  extensions: [jpg, jpeg, png, webp, gif, svg, mp4, webm]
+  categories: [image, video]
+
+content:
+  - name: gallery_images
+    label: Image Gallery
+    path: data/gallery-images
+    type: collection
+    view:
+      fields: [title, category, image]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: image
+        label: Upload Image
+        type: image
+        required: true
+      - name: alt
+        label: Alt Text (for accessibility)
+        type: string
+      - name: caption
+        label: Caption
+        type: text
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: [manasa, bihula, ritual, boat, festival]
+
+  - name: gallery_videos
+    label: Video Gallery
+    path: data/gallery-videos
+    type: collection
+    view:
+      fields: [title, category, video_file]
+    fields:
+      - name: title
+        label: Video Title
+        type: string
+        required: true
+      - name: video_file
+        label: Upload Video File
+        type: file
+        required: true
+        options:
+          accept: video/*
+          # If the video is large, switch to type: string and paste an external URL
+      - name: poster
+        label: Poster Image
+        type: image
+      - name: description
+        label: Description
+        type: text
+      - name: category
+        label: Category (multi-select allowed)
+        type: select
+        required: true
+        multiple: true
+        options:
+          values: [bhasan, manasa, ritual, story, beginner]
