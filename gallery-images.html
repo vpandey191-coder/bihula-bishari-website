@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery — Bihula Bishari</title>
+<meta name="description" content="Photographs of Bihula–Bishari rituals, Manasa shrines, boats, and festival moments.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<header>
+<nav>
+<ul>
+<li><a href="about.html">About</a></li>
+<li><a href="legend.html">Legend</a></li>
+<li><a href="rituals.html">Rituals</a></li>
+<li><a href="schedule.html">Events</a></li>
+<li><a href="gallery-videos.html">Videos</a></li>
+<li><a href="gallery-images.html">Images</a></li>
+<li><a href="blog.html">Journal</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="new-visitor.html" class="cta">Plan a Visit</a></li>
+</ul>
+<a href="index.html" class="logo">Bihula Bishari</a>
+</nav>
+</header>
+<main>
+<h1>Image Gallery</h1>
+<p class="lead">Deities, rituals, boats, and festival moments. Click any image to enlarge.</p>
+<div class="gallery-filters" data-target="image-grid">
+<button class="active" data-filter="all">All</button>
+<button data-filter="manasa">Manasa</button>
+<button data-filter="bihula">Bihula</button>
+<button data-filter="ritual">Ritual</button>
+<button data-filter="boat">Boat</button>
+<button data-filter="festival">Festival</button>
+</div>
+<div class="image-grid" id="image-grid">
+<noscript><p class="note">Please enable JavaScript to view the image gallery.</p></noscript>
+</div>
+<p class="note">All photographs are from our own festivals and rituals. No stock images.</p>
+</main>
+<footer>
+<p>© 2024 Bihula Bishari · support.bihulabisharidotcom@gmail.com</p>
+<p><a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></p>
+</footer>
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+<button class="lightbox-close" aria-label="Close">&times;</button>
+<button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+<img id="lightbox-img" src="" alt="">
+<p class="lightbox-caption" id="lightbox-caption"></p>
+<button class="lightbox-next" aria-label="Next image">&#8250;</button>
+</div>
+<script src="gallery.js"></script>
+</body>
+</html>
