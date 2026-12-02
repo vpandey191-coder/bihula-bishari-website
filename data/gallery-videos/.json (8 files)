@@ -1,0 +1,78 @@
+json
+{
+"title": "What is Bhasan? — An Introduction",
+"video_file": "videos/bhasan-intro.mp4",
+"poster": "images/bhasan-intro-poster.jpg",
+"description": "Overview of the folk performance tradition. 5 min.",
+"category": "bhasan beginner"
+}
+```
+data/gallery-videos/02-bihula-bhasan.json
+```json
+{
+"title": "Bihula's Journey — Bhasan Excerpt",
+"video_file": "videos/bihula-bhasan.mp4",
+"poster": "images/bihula-bhasan-poster.jpg",
+"description": "The river voyage and the plea to the gods. 12 min.",
+"category": "bhasan"
+}
+```
+data/gallery-videos/03-lakhindar-bhasan.json
+```json
+{
+"title": "Lakhindar and the Serpent — Bhasan",
+"video_file": "videos/lakhindar-bhasan.mp4",
+"poster": "images/lakhindar-poster.jpg",
+"description": "The fateful night and the snakebite. 10 min.",
+"category": "bhasan"
+}
+```
+data/gallery-videos/04-manasa-vandana.json
+```json
+{
+"title": "Manasa Vandana — Invocation",
+"video_file": "videos/manasa-vandana.mp4",
+"poster": "images/manasa-vandana-poster.jpg",
+"description": "Traditional devotional song to the serpent goddess. 8 min.",
+"category": "manasa"
+}
+```
+data/gallery-videos/05-manasa-aarti.json
+```json
+{
+"title": "Manasa Aarti — Evening Ritual",
+"video_file": "videos/manasa-aarti.mp4",
+"poster": "images/manasa-aarti-poster.jpg",
+"description": "Lamp offering and congregational chant. 6 min.",
+"category": "manasa"
+}
+```
+data/gallery-videos/06-boat-ritual.json
+```json
+{
+"title": "Bera Bhasa — Boat Ritual",
+"video_file": "videos/boat-ritual.mp4",
+"poster": "images/boat-ritual-poster.jpg",
+"description": "Floating the decorated boat on the river. 7 min.",
+"category": "ritual"
+}
+```
+data/gallery-videos/07-bihula-puja.json
+```json
+{
+"title": "Bihula Puja — Shrine Offering",
+"video_file": "videos/bihula-puja.mp4",
+"poster": "images/bihula-puja-poster.jpg",
+"description": "Flowers, incense, and the vow of devotion. 9 min.",
+"category": "ritual"
+}
+```
+data/gallery-videos/08-legend-story.json
+```json
+{
+"title": "The Bihula–Bishari Legend — Told Simply",
+"video_file": "videos/legend-story.mp4",
+"poster": "images/legend-story-poster.jpg",
+"description": "For first-time listeners. 10 min.",
+"category": "story beginner"
+}
